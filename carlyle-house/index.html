@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carlyle House Apartments · Revere, MA — Redesign Preview</title>
+<meta name="description" content="Unofficial redesign concept for Carlyle House Apartments, 135 Ward Street, Revere, MA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/facade.jpg">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23191816'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='32' fill='%23F6F3EE' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="preview-strip">Redesign Preview — Prepared for Carlyle House Apartments · Unofficial concept</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Carlyle House Apartments home">
+      <span class="brand-name">Carlyle House</span>
+      <span class="brand-sub">Apartments · Revere</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#walkthrough">Step Inside</a>
+      <a href="#residences">Residences</a>
+      <a href="#building">The Building</a>
+      <a href="#neighborhood">Neighborhood</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+17812843885">(781) 284-3885</a>
+      <a class="btn btn-small" href="#tour">Schedule a Tour</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="stage" id="stage">
+    <svg class="facade" id="facade" viewBox="0 30 1600 1040" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Carlyle House building facade. Choose a level to explore.">
+      <defs>
+        <mask id="dim-mask"><rect x="0" y="0" width="1600" height="1113" fill="white"/><polygon id="mask-poly" points="590,190 711,109 1600,728 1600,770 711,331 590,400" fill="black"/></mask>
+        <linearGradient id="band-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE7B8" stop-opacity=".5"/><stop offset=".5" stop-color="#FFE2A8" stop-opacity=".32"/><stop offset="1" stop-color="#FFE2A8" stop-opacity=".2"/></linearGradient>
+        <filter id="glow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+      </defs>
+      <image href="assets/facade.jpg" x="0" y="0" width="1600" height="1113" preserveAspectRatio="none"/>
+      <rect class="dim" x="0" y="0" width="1600" height="1113" mask="url(#dim-mask)"/>
+      <polygon id="band-glow" class="band-glow" points="590,190 711,109 1600,728 1600,770 711,331 590,400" filter="url(#glow)"/>
+      <polygon id="band" class="band" points="590,190 711,109 1600,728 1600,770 711,331 590,400"/>
+      <g class="hits">
+        <polygon class="hit" data-floor="0" points="590,190 711,109 1600,728 1600,770 711,331 590,400" tabindex="-1"/>
+        <polygon class="hit" data-floor="1" points="590,400 711,331 1600,770 1600,813 711,550 590,590" tabindex="-1"/>
+        <polygon class="hit" data-floor="2" points="590,590 711,550 1600,813 1600,856 711,769 590,775" tabindex="-1"/>
+        <polygon class="hit" data-floor="3" points="590,775 711,769 1600,856 1600,939 711,1063 590,1060" tabindex="-1"/>
+      </g>
+    </svg>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="rail" role="tablist" aria-label="Building levels">
+      <button class="rail-btn is-active" role="tab" data-floor="0" aria-selected="true"><span class="rail-num">3</span><span class="rail-label">Level 3</span></button>
+      <button class="rail-btn" role="tab" data-floor="1" aria-selected="false"><span class="rail-num">2</span><span class="rail-label">Level 2</span></button>
+      <button class="rail-btn" role="tab" data-floor="2" aria-selected="false"><span class="rail-num">1</span><span class="rail-label">Level 1</span></button>
+      <button class="rail-btn" role="tab" data-floor="3" aria-selected="false"><span class="rail-num">S</span><span class="rail-label">Street</span></button>
+    </div>
+  </div>
+  <div class="wrap hero-content">
+    <p class="hero-address">135 Ward Street, Revere</p>
+    <h1>Room to breathe, ten minutes from Boston.</h1>
+    <p class="hero-lede">Studio, one and two bedroom apartments with heat and hot water included, private balconies on most homes, and a pool and courtyard for summer.</p>
+    <a class="btn btn-light" href="#tour">Schedule a Tour</a>
+    <p class="hero-hint">Move across the building to explore each level.</p>
+  </div>
+  <aside class="floor-card" id="floor-card" aria-live="polite">
+    <div class="fc-top"><span class="fc-num" id="fc-num">3</span><span class="fc-of" id="fc-of">of 3 residential levels</span></div>
+    <h2 class="fc-title" id="fc-title">Upper residential level</h2>
+    <p class="fc-desc" id="fc-desc">The top floor of homes, reached by elevator, with private balconies on most apartments.</p>
+    <dl class="fc-stats" id="fc-stats"></dl>
+    <button class="fc-btn" id="fc-btn" type="button">Step inside <span aria-hidden="true">→</span></button>
+  </aside>
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div class="wrap facts-grid">
+    <div class="fact"><span class="fact-big">$1,900</span><span class="fact-small">One bedrooms starting at, per month</span></div>
+    <div class="fact"><span class="fact-big">Heat &amp; hot water</span><span class="fact-small">Included in every home</span></div>
+    <div class="fact"><span class="fact-big">2 miles</span><span class="fact-small">To the Blue Line at Wonderland</span></div>
+    <div class="fact"><span class="fact-big">24 hours</span><span class="fact-small">On-site maintenance crew</span></div>
+  </div>
+</section>
+
+<section class="walk" id="walkthrough">
+  <div class="wrap walk-head">
+    <div>
+      <h2>Step inside</h2>
+      <p class="walk-context" id="walk-context">Homes on the upper residential level</p>
+    </div>
+    <p class="walk-note">Real photos from apartments at Carlyle House. Layouts and finishes vary by home.</p>
+  </div>
+  <div class="walk-stage" id="walk-stage">
+    <img class="walk-img is-on" src="assets/living.jpg" alt="Living room in a Carlyle House apartment">
+    <img class="walk-img" src="" alt="" aria-hidden="true">
+    <div class="walk-shade"></div>
+    <div class="walk-caption">
+      <h3 id="room-name">Living room</h3>
+      <p id="room-desc">Wall-to-wall carpet, air conditioning and heat included.</p>
+    </div>
+    <div class="walk-ctrl">
+      <span class="walk-count" id="walk-count">1 / 7</span>
+      <button class="walk-arrow" id="walk-prev" type="button" aria-label="Previous room">←</button>
+      <button class="walk-arrow" id="walk-next" type="button" aria-label="Next room">→</button>
+    </div>
+  </div>
+  <div class="wrap"><div class="rooms" id="rooms" role="tablist" aria-label="Rooms"></div></div>
+</section>
+
+<section class="intro wrap">
+  <h2 class="intro-quote">A well-kept brick community on the North Shore, with real space and the heat already included.</h2>
+  <div class="intro-body">
+    <p>Carlyle House sits just off Route 1, next door to Northgate Shopping Center and a short ride from Revere Beach, Logan Airport and downtown Boston.</p>
+    <p>Our on-site management office and superintendent look after the grounds, the elevator building and every apartment, with professional snow removal and landscaping all year.</p>
+  </div>
+</section>
+
+<section class="residences" id="residences">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Choose your residence</h2>
+      <p>Three layouts, all with heat and hot water included. Rents below are starting prices as currently listed; call for today's availability.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Floor plan types">
+      <button class="tab is-active" role="tab" aria-selected="true" aria-controls="plan-panel" data-plan="studio">Studio</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="plan-panel" data-plan="one">One Bedroom</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="plan-panel" data-plan="two">Two Bedroom</button>
+    </div>
+
+    <div class="plan" id="plan-panel" role="tabpanel" aria-live="polite">
+      <figure class="plan-media">
+        <img id="plan-img" src="assets/living-2.jpg" alt="Living room in a Carlyle House apartment">
+        <img id="plan-img-2" class="plan-inset" src="assets/kitchen.jpg" alt="Kitchen with stainless appliances in a Carlyle House apartment">
+      </figure>
+      <div class="plan-info">
+        <h3 id="plan-name">Studio</h3>
+        <p class="plan-price"><span>Starting at</span> <strong id="plan-rent">$1,950</strong> <span>/ month</span></p>
+        <p class="plan-desc" id="plan-desc">An open, efficient home for one, with the same included heat, air conditioning and dishwasher as our larger layouts.</p>
+        <ul class="plan-list">
+          <li>Heat &amp; hot water included</li>
+          <li>Air conditioning</li>
+          <li>Dishwasher &amp; garbage disposal</li>
+          <li>Spacious closets</li>
+          <li>Wall-to-wall carpet</li>
+          <li>Private patio or balcony in most homes</li>
+        </ul>
+        <button class="btn" id="plan-tour" type="button">Tour This Floor Plan</button>
+        <p class="plan-note">Photos show apartments at Carlyle House. Finishes vary by home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="building" id="building">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The building and grounds</h2>
+      <p>An elevator building with balconies, mature trees and a private courtyard, cared for by an on-site team.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g g-a"><img src="assets/hero-building.jpg" alt="Carlyle House building across its lawn" loading="lazy"><figcaption>Lawns and mature trees around the building</figcaption></figure>
+      <figure class="g g-b"><img src="assets/entrance.jpg" alt="Main entrance of Carlyle House with ramp and green roof" loading="lazy"><figcaption>The main entrance</figcaption></figure>
+      <figure class="g g-c"><img src="assets/grounds-summer.jpg" alt="Carlyle House courtyard in summer under large trees" loading="lazy"><figcaption>The courtyard in summer</figcaption></figure>
+      <figure class="g g-d"><img src="assets/kitchen.jpg" alt="Apartment kitchen with stainless steel appliances" loading="lazy"><figcaption>Kitchens with dishwashers</figcaption></figure>
+      <figure class="g g-e"><img src="assets/balcony-view.jpg" alt="View from a private balcony at Carlyle House" loading="lazy"><figcaption>From a private balcony</figcaption></figure>
+      <figure class="g g-f"><img src="assets/bedroom.jpg" alt="Bedroom in a Carlyle House apartment" loading="lazy"><figcaption>Bright bedrooms</figcaption></figure>
+    </div>
+
+    <div class="amenities">
+      <div>
+        <h3>In the building</h3>
+        <ul>
+          <li>Swimming pool and private courtyard</li>
+          <li>Brand new playground</li>
+          <li>Elevator access</li>
+          <li>Free parking, with covered parking available</li>
+          <li>On-site laundry</li>
+          <li>On-site management office and superintendent</li>
+          <li>24-hour emergency maintenance</li>
+          <li>Intercom system and security cameras</li>
+          <li>Professional snow removal and landscaping</li>
+          <li>Free rubbish removal</li>
+        </ul>
+      </div>
+      <div>
+        <h3>In your home</h3>
+        <ul>
+          <li>Heat and hot water included</li>
+          <li>Air conditioning</li>
+          <li>Dishwasher and garbage disposal</li>
+          <li>Private patio or balcony (most units)</li>
+          <li>Spacious closets</li>
+          <li>Wall-to-wall carpet</li>
+          <li>Cable and internet ready</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hood" id="neighborhood">
+  <div class="hood-media"><img src="assets/grounds-summer-2.jpg" alt="Tree-lined grounds at Carlyle House" loading="lazy"></div>
+  <div class="hood-body">
+    <h2>Close to the city, the beach and everyday errands</h2>
+    <dl class="hood-list">
+      <div><dt>Northgate Shopping Center</dt><dd>Next door</dd></div>
+      <div><dt>BJ's Wholesale</dt><dd>3-minute walk</dd></div>
+      <div><dt>Stop &amp; Shop</dt><dd>1 mile</dd></div>
+      <div><dt>Wonderland Station, Blue Line</dt><dd>2 miles</dd></div>
+      <div><dt>Bus routes 119, 411 and 429</dt><dd>At your door</dd></div>
+      <div><dt>Revere Beach</dt><dd>10 minutes</dd></div>
+      <div><dt>Logan Airport</dt><dd>10 minutes</dd></div>
+      <div><dt>Downtown Boston</dt><dd>10 minutes</dd></div>
+      <div><dt>Route 1</dt><dd>1.1 miles</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="tour" id="tour">
+  <div class="wrap tour-grid">
+    <div class="tour-intro">
+      <h2>Schedule a private tour</h2>
+      <p>Tell us which home you'd like to see and when you hope to move. Our leasing team will call or email to confirm a time.</p>
+      <p class="tour-call">Prefer to talk now? <a href="tel:+17812843885">(781) 284-3885</a></p>
+    </div>
+
+    <form class="tour-form" name="schedule-tour" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="schedule-tour">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+      <div class="field full">
+        <label for="f-plan">Floor plan</label>
+        <select id="f-plan" name="floor-plan">
+          <option value="">Not sure yet</option>
+          <option value="Studio">Studio</option>
+          <option value="One Bedroom">One Bedroom</option>
+          <option value="Two Bedroom">Two Bedroom</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-name">Full name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+        <span class="err">Please enter your name.</span>
+      </div>
+      <div class="field">
+        <label for="f-phone">Phone</label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+        <span class="err">Please enter a valid phone number.</span>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+        <span class="err">Please enter a valid email.</span>
+      </div>
+      <div class="field">
+        <label for="f-move">Desired move-in</label>
+        <input id="f-move" name="move-in" type="date" required>
+        <span class="err">Please choose a move-in date.</span>
+      </div>
+      <fieldset class="field full toggle">
+        <legend>Tour type</legend>
+        <label><input type="radio" name="tour-type" value="In person" checked><span>In person</span></label>
+        <label><input type="radio" name="tour-type" value="Virtual"><span>Virtual</span></label>
+      </fieldset>
+      <div class="field full">
+        <label for="f-notes">Anything we should know? <em>(optional)</em></label>
+        <textarea id="f-notes" name="notes" rows="3"></textarea>
+      </div>
+      <div class="full form-foot">
+        <button class="btn" type="submit">Request My Tour</button>
+        <p class="form-msg" role="alert" aria-live="assertive"></p>
+      </div>
+    </form>
+
+    <div class="tour-thanks" hidden>
+      <h3>Thank you, your request is in.</h3>
+      <p>The Carlyle House leasing team will reach out shortly to confirm your tour. For anything urgent, call <a href="tel:+17812843885">(781) 284-3885</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2>Visit the leasing office</h2>
+      <p class="visit-sub">Our management office is on site at Carlyle House.</p>
+    </div>
+    <div class="visit-cols">
+      <div><h3>Address</h3><p>135 Ward Street<br>Revere, MA 02151</p><a class="link" href="https://www.google.com/maps/search/?api=1&query=135+Ward+Street+Revere+MA+02151" target="_blank" rel="noopener">Get directions</a></div>
+      <div><h3>Leasing</h3><p><a href="tel:+17812843885">(781) 284-3885</a><br><a href="mailto:MAProperties@dfi.cc">MAProperties@dfi.cc</a></p></div>
+      <div><h3>Office hours</h3><p>Call the leasing office to arrange a visit time.</p></div>
+      <div><h3>Managed by</h3><p>Diversified Funding, Inc.<br>63 Atlantic Avenue, Boston</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">Carlyle House Apartments</p>
+    <p>135 Ward Street, Revere, MA 02151 · <a href="tel:+17812843885">(781) 284-3885</a></p>
+    <p class="eho">Equal Housing Opportunity. Rents are starting prices as listed by the property and subject to change.</p>
+    <p class="footer-preview">Redesign Preview — Prepared for Carlyle House Apartments · Unofficial concept, not affiliated with or endorsed by Diversified Funding, Inc.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
