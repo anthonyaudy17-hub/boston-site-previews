@@ -1,13 +1,13 @@
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const nav=$('#nav');const onScroll=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();new IntersectionObserver(([e])=>nav.classList.toggle('solid',!e.isIntersecting||scrollY>40),{rootMargin:'-80px 0px 0px 0px'}).observe(document.querySelector('.hero'));
+const nav=$('#nav');const mbar=$('#mbar');new IntersectionObserver(([e])=>{const s=!e.isIntersecting;mbar.classList.toggle('show',s);mbar.setAttribute('aria-hidden',!s);$$('a',mbar).forEach(a=>a.tabIndex=s?0:-1)},{threshold:0,rootMargin:'0px 0px -35% 0px'}).observe($('#hero'));const onScroll=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();new IntersectionObserver(([e])=>nav.classList.toggle('solid',!e.isIntersecting||scrollY>40),{rootMargin:'-80px 0px 0px 0px'}).observe(document.querySelector('.hero'));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
 $$('.reveal').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.hero')?i*0.12:0)+'s';io.observe(el)});
 // estimator
-const SYS={asphalt:{name:'Architectural Asphalt',lo:6.2,hi:9.0,life:'30+ years',time:'1–2 days',img:'assets/mat-asphalt.jpg',alt:'Architectural asphalt shingle roof'},
-metal:{name:'Standing-Seam Metal',lo:13,hi:19,life:'50+ years',time:'3–5 days',img:'assets/mat-metal.jpg',alt:'Standing-seam metal roof'},
-slate:{name:'Natural Slate',lo:24,hi:36,life:'100+ years',time:'1–3 weeks',img:'assets/mat-slate.jpg',alt:'Natural slate roof with copper dormers'},
-flat:{name:'Flat / TPO & Copper',lo:10,hi:16,life:'30–70 years',time:'1–3 days',img:'assets/mat-flat.jpg',alt:'Modern home with flat roof'}};
+const SYS={asphalt:{name:'Architectural Asphalt',lo:6.2,hi:9.0,life:'30+ years',time:'1–2 days',img:'assets/mat-asphalt.jpg?v=4',alt:'Architectural asphalt shingle roof'},
+metal:{name:'Standing-Seam Metal',lo:13,hi:19,life:'50+ years',time:'3–5 days',img:'assets/mat-metal.jpg?v=4',alt:'Standing-seam metal roof'},
+slate:{name:'Natural Slate',lo:24,hi:36,life:'100+ years',time:'1–3 weeks',img:'assets/mat-slate.jpg?v=4',alt:'Natural slate roof with copper dormers'},
+flat:{name:'Flat / TPO & Copper',lo:10,hi:16,life:'30–70 years',time:'1–3 days',img:'assets/mat-flat.jpg?v=4',alt:'Modern home with flat roof'}};
 const PITCH={low:1.0,std:1.18,steep:1.42};const PW={low:1,std:1,steep:1.15};
 let st={sys:'asphalt',size:2400,p:'std'};
 const fmt=n=>'$'+(Math.round(n/100)*100).toLocaleString('en-US');
