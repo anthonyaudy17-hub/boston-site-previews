@@ -218,3 +218,10 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.015em;margin:
 .walk-arrow{width:46px;height:46px}
 .rooms{margin-top:18px}.room-btn{padding:10px 16px;font-size:13.5px}
 }
+/* ===== QA fixes ===== */
+[hidden]{display:none!important}
+html{scroll-padding-top:92px}
+section[id],#tour,#visit,#walkthrough,#residences,#building,#neighborhood{scroll-margin-top:92px}
+@media (max-width:720px){html{scroll-padding-top:78px}section[id],#tour,#visit,#walkthrough,#residences,#building,#neighborhood{scroll-margin-top:78px}
+.rooms{flex-wrap:wrap;overflow-x:visible;gap:8px}
+}

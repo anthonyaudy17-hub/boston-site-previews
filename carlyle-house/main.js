@@ -111,16 +111,18 @@ var rooms=document.getElementById("rooms");
 rooms.innerHTML=R.map(function(r,i){return '<button class="room-btn'+(i?'':' is-active')+'" role="tab" aria-selected="'+(i?'false':'true')+'" data-i="'+i+'">'+r.n+'</button>';}).join("");
 var rbtns=[].slice.call(rooms.querySelectorAll(".room-btn"));
 R.forEach(function(r){var im=new Image();im.src=r.src;});
+var token=0,capT=0;
 function room(i){
- i=(i+R.length)%R.length;if(i===ri)return;ri=i;var r=R[i];
- var back=imgs[1-front];back.src=r.src;back.alt=r.alt;back.removeAttribute("aria-hidden");
+ i=(i+R.length)%R.length;if(i===ri)return;ri=i;var r=R[i];var my=++token;
+ var back=imgs[1-front],cur=imgs[front];back.onload=null;back.src=r.src;back.alt=r.alt;back.removeAttribute("aria-hidden");
  stage.classList.add("is-changing");
- var swap=function(){back.classList.add("is-on");imgs[front].classList.remove("is-on");imgs[front].setAttribute("aria-hidden","true");front=1-front;
-  setTimeout(function(){document.getElementById("room-name").textContent=r.n;document.getElementById("room-desc").textContent=r.d;stage.classList.remove("is-changing");},260);};
- if(back.complete&&back.naturalWidth)swap();else back.onload=swap;
+ var swap=function(){if(my!==token)return;
+  back.classList.add("is-on");cur.classList.remove("is-on");cur.setAttribute("aria-hidden","true");front=imgs[0]===back?0:1;
+  clearTimeout(capT);capT=setTimeout(function(){if(my!==token)return;document.getElementById("room-name").textContent=r.n;document.getElementById("room-desc").textContent=r.d;stage.classList.remove("is-changing");},260);};
+ if(back.complete&&back.naturalWidth)swap();else{back.onload=swap;back.onerror=swap;}
  document.getElementById("walk-count").textContent=(i+1)+" / "+R.length;
  rbtns.forEach(function(b,j){b.classList.toggle("is-active",j===i);b.setAttribute("aria-selected",j===i?"true":"false");});
- var ab=rbtns[i];rooms.scrollTo({left:ab.offsetLeft-rooms.clientWidth/2+ab.clientWidth/2,behavior:"smooth"});
+ var ab=rbtns[i];if(rooms.scrollWidth>rooms.clientWidth)rooms.scrollTo({left:ab.offsetLeft-rooms.clientWidth/2+ab.clientWidth/2,behavior:"smooth"});
 }
 rbtns.forEach(function(b){b.addEventListener("click",function(){room(+b.dataset.i);});});
 document.getElementById("walk-prev").addEventListener("click",function(){room(ri-1)});

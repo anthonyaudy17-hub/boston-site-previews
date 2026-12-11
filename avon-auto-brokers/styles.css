@@ -147,3 +147,9 @@ select,input{font:15px Inter;color:var(--ink);height:44px;border:1px solid var(-
 #d-img{touch-action:pan-y;-webkit-user-drag:none;user-select:none}
 .thumbs{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;overscroll-behavior-x:contain;scrollbar-width:none;min-width:0;max-width:100%}
 .thumbs::-webkit-scrollbar{display:none}.thumbs button{flex-shrink:0}
+
+/* mobile: show all body-style filters, wrapped, no horizontal swipe needed */
+@media (max-width:768px){
+ .chips{display:flex;flex-wrap:wrap;gap:8px;overflow:visible;width:100%;max-width:100%;margin-right:0;padding:2px 0;-webkit-mask-image:none;mask-image:none;scroll-snap-type:none}
+ .chip{flex-shrink:1}
+}
