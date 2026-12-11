@@ -1,130 +1,19 @@
-[
- {
-  "asset": "mat-asphalt.jpg",
-  "file": "asphalt-36.jpg",
-  "title": "Rubber roof shingle 02",
-  "creator": "Wikideas1",
-  "license": "cc0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=143615045"
- },
- {
-  "asset": "mat-metal.jpg",
-  "file": "metal-2.jpg",
-  "title": "Standing seam metal roof 3",
-  "creator": "Wikideas1",
-  "license": "cc0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=133391168"
- },
- {
-  "asset": "mat-slate.jpg",
-  "file": "slate-0.jpg",
-  "title": "Sirrako slate roof",
-  "creator": "Etan J. Tal",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=164866777"
- },
- {
-  "asset": "mat-copper.jpg",
-  "file": "copper-4.jpg",
-  "title": "Copper roof Lysekil Hotel, detail",
-  "creator": null,
-  "license": "cc0",
-  "page": "https://www.rawpixel.com/image/6077379/copper-roof-lysekil-hotel-detail"
- },
- {
-  "asset": "proj-newton.jpg",
-  "file": "house-11.jpg",
-  "title": "House at 47 Sargent St., Newton, Massachusetts",
-  "creator": "Thomas Kelley from Boston, MA",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=3976238"
- },
- {
-  "asset": "proj-brookline.jpg",
-  "file": "slate-14.jpg",
-  "title": "Dean Architects - fmr Railway Branch YMCA - Depew, New York - 20210219",
-  "creator": "Andre Carrotflower",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=104313981"
- },
- {
-  "asset": "proj-wellesley.jpg",
-  "file": "house-17.jpg",
-  "title": "Henry I. Harriman House, Newton, Massachusetts",
-  "creator": "Thomas Kelley from Boston, MA",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=3976209"
- },
- {
-  "asset": "proj-dedham.jpg",
-  "file": "metal-12.jpg",
-  "title": "Standing seam metal roof aerial",
-  "creator": "Wikideas1",
-  "license": "cc0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=137674686"
- },
- {
-  "asset": "proj-milton.jpg",
-  "file": "house-4.jpg",
-  "title": "File:King House, Newton MA.jpg",
-  "creator": "John Phelan",
-  "license": "by",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=16026496"
- },
- {
-  "asset": "proj-newton2.jpg",
-  "file": "house-19.jpg",
-  "title": "Kistler House, Newton, Massachusetts",
-  "creator": "Thomas Kelley from Boston, MA",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=3976168"
- },
- {
-  "asset": "proj-quincy.jpg",
-  "file": "copper-34.jpg",
-  "title": "Gutter pipes of copper (6038268904)",
-  "creator": "Jens Rost",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=127443139"
- },
- {
-  "asset": "crew.jpg",
-  "file": "metal-19.jpg",
-  "title": "Worker and roof seamer machine",
-  "creator": "Rider di",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=64775512"
- },
- {
-  "asset": "ice-dam.jpg",
-  "file": "slate-4.jpg",
-  "title": "Ice dam slate roof",
-  "creator": "Dmcroof",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=8808497"
- },
- {
-  "asset": "slate-texture.jpg",
-  "file": "slate-5.jpg",
-  "title": "Slate Roof (6062242121)",
-  "creator": "Tim Green from Bradford",
-  "license": "by",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=52189876"
- },
- {
-  "asset": "before.jpg",
-  "file": "old-23.jpg",
-  "title": "Asphalt shingles damage",
-  "creator": "Samuel Bolton",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=93520444"
- },
- {
-  "asset": "after.jpg",
-  "file": "asphalt-3.jpg",
-  "title": "Shingle Roof 1 2017-04-21",
-  "creator": "FASTILY",
-  "license": "by-sa",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=58215303"
- }
-]
+{
+ "hero/og/p1": "https://www.pexels.com/photo/40360320/",
+ "mat-asphalt/p3": "https://www.pexels.com/photo/33607464/",
+ "mat-metal/p4": "https://www.pexels.com/photo/11557060/",
+ "mat-slate/after/p6": "https://www.pexels.com/photo/37771658/",
+ "mat-flat": "https://www.pexels.com/photo/4626268/",
+ "before": "https://www.pexels.com/photo/34439915/",
+ "crew-1": "https://www.pexels.com/photo/33404248/",
+ "crew-2": "https://www.pexels.com/photo/38028508/",
+ "crew-3": "https://www.pexels.com/photo/37677394/",
+ "ice": "https://www.pexels.com/photo/10593298/",
+ "p2": "https://www.pexels.com/photo/18098285/",
+ "p5": "https://www.pexels.com/photo/40382391/",
+ "p7": "https://www.pexels.com/photo/29158139/",
+ "p8": "https://www.pexels.com/photo/2513975/",
+ "p9": "https://www.pexels.com/photo/1396132/",
+ "p10": "https://www.pexels.com/photo/38613116/",
+ "p11": "https://www.pexels.com/photo/33847196/"
+}
