@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GM Auto Sales &amp; Services · Roslindale, MA — Redesign Preview</title>
+<meta name="description" content="Unofficial redesign concept prepared for GM Auto Sales & Services, 4415 Washington St, Roslindale, MA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/gm-logo-crop.png">
+</head>
+<body>
+<div class="preview-strip"><span class="ps-long">Redesign Preview — Prepared for GM Auto Sales &amp; Services · Unofficial concept</span><span class="ps-short">Redesign Preview — GM Auto Sales &amp; Services · Unofficial</span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand" aria-label="GM Auto Sales &amp; Services home">
+      <img src="assets/gm-logo-crop.png" alt="GM" width="56" height="25">
+      <span>Auto Sales &amp; Services</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#inventory">Inventory</a>
+      <a href="#service">Service</a>
+      <a href="#test-drive">Test drive</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="nav-phone" href="tel:+16178214687">(617) 821-4687</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-top">
+    <div class="hero-head">
+      <p class="hero-kicker">GM Auto Sales &amp; Services · 4415 Washington St, Roslindale</p>
+      <h1>Good used cars, sold and serviced under one roof.</h1>
+    </div>
+    <div class="hero-side">
+      <p class="hero-lede">Every car below is listed for sale right now with its price and mileage up front — plus financing, trade-in appraisals and a full service shop on the same lot.</p>
+      <a class="btn btn-primary" href="#inventory">Browse inventory <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <figure class="hero-frame">
+      <img class="hero-img" src="assets/cars/2019-bmw-x5-xdrive40i.jpg" alt="2019 BMW X5 parked in front of the GM Auto Sales &amp; Services building on Washington Street, Roslindale" fetchpriority="high" width="1280" height="720">
+      <figcaption>On the lot now: 2019 BMW X5 xDrive40i · $21,429 · 103,073 mi</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap facts-grid">
+    <div><strong id="factCount">38</strong><span>vehicles listed for sale</span></div>
+    <div><strong>Sales + service</strong><span>inspection, repairs &amp; tune-ups on site</span></div>
+    <div><strong>Mon–Fri 9–5:30</strong><span>Saturday 8–3 · Sunday closed</span></div>
+  </div>
+</section>
+
+<section class="inventory" id="inventory">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>On the lot this week</h2>
+        <p class="muted">Real vehicles, real prices, real mileage. Tap any car for full specs and a monthly payment estimate.</p>
+      </div>
+      <label class="sort">
+        <span>Sort</span>
+        <select id="sort" aria-label="Sort vehicles">
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="year-desc">Year: newest first</option>
+          <option value="miles-asc">Mileage: lowest first</option>
+        </select>
+      </label>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="Filter by body style"></div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="inv-note muted" id="invNote"></p>
+  </div>
+</section>
+
+<section class="service" id="service">
+  <div class="wrap service-grid">
+    <figure class="service-photo">
+      <img src="assets/cars/2020-gmc-terrain-slt.jpg" alt="2020 GMC Terrain in front of the GM Auto Sales &amp; Services service bays" loading="lazy">
+    </figure>
+    <div class="service-copy">
+      <h2>Buy it here. Keep it running here.</h2>
+      <p class="muted">The same building that sells the car has its own service bays — so the people who sold you the car are the ones who look after it.</p>
+      <div class="svc-cols">
+        <div>
+          <h3>Buying</h3>
+          <ul>
+            <li><b>Financing</b>Apply online before you visit; we'll walk you through the numbers.</li>
+            <li><b>Trade-in appraisal</b>Bring your current car — we want your vehicle.</li>
+            <li><b>Vehicle history reports</b>CARFAX reports available on our listings.</li>
+            <li><b>Honest referrals</b>If we don't have the car you need, we'll tell you which lot does.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Service bays</h3>
+          <ul>
+            <li><b>Mass. inspection</b>State inspection station on site.</li>
+            <li><b>Check engine light</b>Diagnostics and repair.</li>
+            <li><b>Oil change &amp; tune-up</b>Routine maintenance.</li>
+            <li><b>Tires, alignment &amp; brakes</b>Wheel alignment and brake work.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="test-drive">
+  <div class="wrap booking-grid">
+    <div class="booking-copy">
+      <h2>Schedule a test drive</h2>
+      <p class="muted">Pick a car and a time that works. We'll confirm by phone before you head over.</p>
+      <div class="booking-direct">
+        <span class="muted">Rather talk now?</span>
+        <a href="tel:+16178214687">(617) 821-4687</a>
+      </div>
+    </div>
+    <form class="form" id="tdForm" name="test-drive" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+      <input type="hidden" name="form-name" value="test-drive">
+      <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+      <label class="field full">
+        <span>Vehicle</span>
+        <select name="vehicle" id="vehicleSelect">
+          <option value="">Not sure yet — help me choose</option>
+        </select>
+      </label>
+      <label class="field"><span>Full name</span><input name="name" id="fName" autocomplete="name" required><em class="err">Please enter your name.</em></label>
+      <label class="field"><span>Phone</span><input name="phone" id="fPhone" type="tel" autocomplete="tel" required><em class="err">Enter a 10-digit phone number.</em></label>
+      <label class="field full"><span>Email</span><input name="email" id="fEmail" type="email" autocomplete="email" required><em class="err">Enter a valid email address.</em></label>
+      <label class="field"><span>Preferred date</span><input name="date" id="fDate" type="date" required><em class="err">Choose a day we're open (Mon–Sat).</em></label>
+      <label class="field"><span>Preferred time</span>
+        <select name="time" id="fTime" required>
+          <option value="">Select a time</option>
+          <option>Morning (9–12)</option>
+          <option>Midday (12–2)</option>
+          <option>Afternoon (2–5)</option>
+        </select><em class="err">Choose a time.</em></label>
+      <label class="field full"><span>Anything we should know? <i>(optional)</i></span><textarea name="message" rows="3" placeholder="Trade-in, financing questions, etc."></textarea></label>
+      <button class="btn btn-primary full" type="submit">Request test drive</button>
+      <p class="form-fine muted full">Preview form — submissions go to a demo inbox, not the dealership.</p>
+    </form>
+    <div class="thanks" id="thanks" hidden>
+      <h3>Request received.</h3>
+      <p class="muted">Thanks — someone from GM Auto Sales &amp; Services would call you to confirm your time. This is a preview, so no message has been sent to the dealership.</p>
+      <button class="btn btn-ghost" type="button" id="again">Book another</button>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2>Visit the lot</h2>
+      <address>
+        GM Auto Sales &amp; Services<br>
+        4415 Washington St<br>
+        Roslindale, MA 02131
+      </address>
+      <a class="visit-phone" href="tel:+16178214687">(617) 821-4687</a>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&query=4415+Washington+St+Roslindale+MA+02131" target="_blank" rel="noopener">Get directions →</a>
+    </div>
+    <table class="hours" aria-label="Business hours">
+      <tr><th>Monday</th><td>9:00 AM – 5:30 PM</td></tr>
+      <tr><th>Tuesday</th><td>9:00 AM – 5:30 PM</td></tr>
+      <tr><th>Wednesday</th><td>9:00 AM – 5:30 PM</td></tr>
+      <tr><th>Thursday</th><td>9:00 AM – 5:30 PM</td></tr>
+      <tr><th>Friday</th><td>9:00 AM – 5:30 PM</td></tr>
+      <tr><th>Saturday</th><td>8:00 AM – 3:00 PM</td></tr>
+      <tr><th>Sunday</th><td>Closed</td></tr>
+    </table>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>GM Auto Sales &amp; Services · 4415 Washington St, Roslindale, MA 02131 · (617) 821-4687</span>
+    <span class="muted">Redesign Preview — Prepared for GM Auto Sales &amp; Services · Unofficial concept. Vehicle data and photos from gmautoma.com, December 2026.</span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+    <div class="sheet-media"><img id="mImg" alt=""></div>
+    <div class="sheet-body">
+      <p class="m-sub muted" id="mSub"></p>
+      <h3 id="mTitle"></h3>
+      <div class="m-price"><span id="mPrice"></span><span class="muted" id="mMiles"></span></div>
+      <dl class="specs" id="mSpecs"></dl>
+      <div class="calc">
+        <h4>Estimate a monthly payment</h4>
+        <div class="calc-row">
+          <label>Down payment<input id="cDown" type="number" min="0" step="500" inputmode="numeric"></label>
+          <label>APR %<input id="cApr" type="number" min="0" max="30" step="0.1" value="8.9" inputmode="decimal"></label>
+        </div>
+        <div class="terms" id="cTerms">
+          <button type="button" data-term="36">36 mo</button>
+          <button type="button" data-term="48">48 mo</button>
+          <button type="button" data-term="60" class="on">60 mo</button>
+          <button type="button" data-term="72">72 mo</button>
+        </div>
+        <div class="calc-out"><strong id="cOut">$0</strong><span>/mo est.</span></div>
+        <p class="calc-fine muted">Estimate only, using standard loan math. Excludes tax, title and fees; your actual rate depends on credit approval.</p>
+      </div>
+      <div class="sheet-actions">
+        <button class="btn btn-primary" type="button" id="mBook">Schedule a test drive</button>
+        <a class="link" id="mLink" target="_blank" rel="noopener">View original listing →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="inventory.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
