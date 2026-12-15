@@ -18,9 +18,13 @@ and encoded as 1080p H.264, 720p H.264, 1080p HEVC, 1080x1920 portrait H.264 and
 
 ## Runway footage (2026-12-15)
 - example-plumbing, -roofing, -towing, -masonry, -electrician, -locksmith: hero loops replaced with photoreal clips generated with Runway (Kling 3.0 Pro, 1920x1080 and 1080x1920, 5 s each, crossfaded into ~4.5 s loops). No third-party license. Raw files: /workspace/runway-heroes/raw/.
-- example-hvac keeps its earlier Grok Imagine clip (Runway retry pending).
+- example-hvac: hero replaced 2026-12-15 with real stock footage, Pexels video 41269610, "Outdoor Air Conditioning Unit in Operation", 3840x2160.
+  https://www.pexels.com/video/outdoor-air-conditioning-unit-in-operation-41269610/ . Pexels License, as above. Portrait cut is a center crop of the 4K source.
 
 ## Section images
 - example-*/media/gen-*.webp: generated images made for these demos (unchanged).
 
 Pexels rules respected: no identifiable person shown in a bad light, no implied endorsement, not resold or redistributed as stock.
+
+## Fonts (2026-12-15)
+All demo fonts are open-source (SIL OFL) via Fontsource, self-hosted: Geist, Geist Mono, Instrument Sans/Serif, Schibsted Grotesk, Hanken Grotesk, Archivo, Bricolage Grotesque, Newsreader, Figtree, Bodoni Moda, Cormorant Garamond, Onest.
