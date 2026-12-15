@@ -16,6 +16,10 @@ and encoded as 1080p H.264, 720p H.264, 1080p HEVC, 1080x1920 portrait H.264 and
   for these LocalLift demo sites (wide 1920x1056 and tall 1056x1920 masters in /workspace/demos/trade-examples/<trade>/footage/).
   Re-looped and re-encoded 2026-12-14; footage content unchanged.
 
+## Runway footage (2026-12-15)
+- example-plumbing, -roofing, -towing, -masonry, -electrician, -locksmith: hero loops replaced with photoreal clips generated with Runway (Kling 3.0 Pro, 1920x1080 and 1080x1920, 5 s each, crossfaded into ~4.5 s loops). No third-party license. Raw files: /workspace/runway-heroes/raw/.
+- example-hvac keeps its earlier Grok Imagine clip (Runway retry pending).
+
 ## Section images
 - example-*/media/gen-*.webp: generated images made for these demos (unchanged).
 
